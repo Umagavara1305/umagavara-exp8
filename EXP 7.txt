@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CampusConnect</title>
+</head>
+<body>
+  <h1>Welcome to CampusConnect</h1>
+  <p>Your one-stop platform to collaborate, share, and grow together!</p>
+  <ul>
+    <li><a href="notes.html">Notes Sharing</a></li>
+    <li><a href="projects.html">Group Projects</a></li>
+    <li><a href="forum.html">Student Forum</a></li>
+    <li><a href="events.html">College Events</a></li>
+  </ul>
+</body>
+</html>
